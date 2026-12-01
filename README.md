@@ -51,7 +51,7 @@ npm init
 npm i express
 npm i nodemon  --save-dev
 
-npm run dev
+npm run dev --> to start to appln
 
 To restore node_module and package-lock.json --> npm i
 
