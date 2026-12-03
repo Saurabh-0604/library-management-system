@@ -1,11 +1,19 @@
+require("node:dns").setServers(["8.8.8.8", "1.1.1.1"]);
 const express = require("express");
 const app = express();
 // const {users} = require("./data/users.json")
+const dotenv = require("dotenv")
+
+// Import the database connection
+const DbConnection = require("./databaseConnection")
 
 // Importing the roots
 const usersRouter = require("./routes/users") 
 const booksRouter = require("./routes/books")
 
+dotenv.config()
+
+DbConnection();
 
 const PORT = 2026;
 
