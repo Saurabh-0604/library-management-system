@@ -55,3 +55,20 @@ npm run dev --> to start to appln
 
 To restore node_module and package-lock.json --> npm i
 
+npm i mongoose
+npm i mongodb
+
+mongodb+srv://<db_username>:<db_password>@cluster0.vhwrzos.mongodb.net/
+mongodb+srv://stdntsaurabh_db_user:N3_wRALNsmf2W4e@cluster0.vhwrzos.mongodb.net/
+mongodb+srv://stdntsaurabh_db_user:<db_password>@cluster0.vhwrzos.mongodb.net/
+
+npm i dotenv
+
+## MVC Architecture
+    >> M: Model (Structure of our MongoDb)
+    >> V: View (Frontend)
+    >> C: Controllers (Brain/Logic of route)
+
+
+##   DTO (Data Transfer Object)
+    
